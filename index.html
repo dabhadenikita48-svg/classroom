@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Classroom Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>🤖 AI Panel</h2>
+    <ul>
+      <li onclick="showSection('home')">🏠 Home</li>
+      <li onclick="showSection('students')">👨‍🎓 Students</li>
+      <li onclick="showSection('attendance')">📅 Attendance</li>
+      <li onclick="showSection('alerts')">🚨 Alerts</li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>AI Classroom Monitoring</h1>
+      <div class="buttons">
+        <button onclick="startCamera()">🎥 Start</button>
+        <button onclick="stopCamera()">⏹ Stop</button>
+      </div>
+    </div>
+
+    <!-- HOME -->
+    <div id="home" class="section active">
+
+      <div class="cards">
+        <div class="card">👥 Total: 60</div>
+        <div class="card">🟢 Attentive: 0</div>
+        <div class="card">🔴 Distracted: 0</div>
+      </div>
+
+      <div class="video-box">
+        <div class="ai-status">🟢 AI Active</div>
+        <video autoplay></video>
+
+        <div class="live-alerts">
+          <h3>🔴 Live Alerts</h3>
+          <ul id="alertList"></ul>
+          </div>
+
+    <!-- STUDENTS -->
+    <div id="students" class="section">
+      <h2>Student List</h2>
+      <ul class="list">
+        <li>Rahul Sharma</li>
+        <li>Priya Verma</li>
+        <li>Amit Patel</li>
+        <li>Neha Singh</li>
+      </ul>
+    </div>
+
+    <!-- ATTENDANCE -->
+    <div id="attendance" class="section">
+      <h2>Live Status</h2>
+      <ul class="list"></ul>
+    </div>
+
+    <!-- ALERTS -->
+    <div id="alerts" class="section">
+      <h2>System Alerts</h2>
+      <ul class="list">
+        <li>📱 Mobile detected</li>
+        <li>😴 Sleeping detected</li>
+      </ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
